@@ -14,6 +14,6 @@ After the pause, interfere this reference with each complementary basis vector a
 
 ## Proof and checks
 
-The [full derivation in Quantum-Dark-Direction-Receiver](https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/0ce70a3756d52df3799287c4642ef2891b0711d5/science/pooled-feedback.md) gives the hypotheses, proof and limits. The [original account](https://github.com/GoGoKo699/Photon-Feedback-Focusing/tree/892b068ac1b02577764d591c2397e6025abe4679/science) supplies the starting model here.
+The [full derivation in Quantum-Dark-Direction-Receiver](https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver/blob/57bb2efbc926768073f6930989ac9d7d0448a595/science/pooled-feedback.md) gives the hypotheses, proof and limits. The [original account](https://github.com/GoGoKo699/Photon-Feedback-Focusing/tree/892b068ac1b02577764d591c2397e6025abe4679/science) supplies the starting model here.
 
 Run `python3 verification/check_pooled_feedback.py` from the repository root to [check the finite example](../verification/check_pooled_feedback.py). See the [guided application](../learning/MILESTONES.md) and [overview](../README.md).
