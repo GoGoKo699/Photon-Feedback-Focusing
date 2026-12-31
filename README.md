@@ -4,6 +4,10 @@
 
 [Physical setting and result](science/model.md) · [Derivation](science/result.md) · [Related work](references/README.md)
 
+## [Finding a dark direction with limited labels](science/pooled-feedback.md)
+
+At ⌈√d⌉ labels per copy, one feedback pause reduces the copy exponent from 7/2 to 13/4 for squared overlap at least one half and success probability 0.9. The [joint analysis](science/pooled-feedback.md) connects this model with [Quantum-Dark-Direction-Receiver](https://github.com/GoGoKo699/Quantum-Dark-Direction-Receiver).
+
 ## How to study the result
 
 Follow a single output mode through the interference calculation. Ask how to estimate its complex amplitudes when each trial reports one bit and every incident vector must have unit norm. Four equally spaced phases isolate the cross term after correcting for the input norm. A partially focused wavefront can then serve as a stronger reference for the next group of modes. This model allows full complex control and treats one target.
