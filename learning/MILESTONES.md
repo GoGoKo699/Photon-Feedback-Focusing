@@ -41,3 +41,7 @@ Use the [proof](../science/result.md) and [finite examples](../verification/READ
 28. **Can each stage use constant relative accuracy?** Prove that the normalized estimate renews the reference guarantee and sum the first-failure probabilities.
 29. **What is the total photon count?** Sum the prefix sizes and the ratios separately.
 30. **Where does extra feedback cease to change the order?** Compare the no-background case with a fixed positive background at logarithmically many batches.
+
+## Applying the final milestone to [finding a dark direction with limited labels](../science/pooled-feedback.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 7](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) (Cambridge, 2018) for unitary averaging and the symmetric subspace. Account for the information from all ports together, then balance the first estimate against the binary interference cost. Compare your calculation with the [finite check](../verification/check_pooled_feedback.py).
